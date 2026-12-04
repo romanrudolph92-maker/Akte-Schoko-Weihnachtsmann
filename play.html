@@ -33,7 +33,7 @@
   <script>
     const params = new URLSearchParams(location.search);
     const rawFile = params.get("file");
-    const rawId = (params.get("id") || "01").replace(/[^a-zA-Z0-9_-]/g, "");
+    const rawId = (params.get("id") || "intro_komissarin").replace(/[^a-zA-Z0-9_-]/g, "");
     const filename = rawFile ? rawFile.replace(/[^a-zA-Z0-9_.-]/g, "") : `${rawId}.mp3`;
     const audio = document.getElementById("player");
     audio.src = filename;
